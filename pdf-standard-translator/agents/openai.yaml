@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Standard Translator"
+  short_description: "Parse technical PDFs and produce translated PDFs"
+  default_prompt: "Use $pdf-standard-translator to parse this PDF with MinerU, translate it accurately, and generate a formatted PDF."
