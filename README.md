@@ -1,5 +1,7 @@
 # PDF Standard Translator Skill
 
+[中文说明](README.zh-CN.md)
+
 A Codex skill for turning technical PDF standards into accurate translated Chinese PDFs.
 
 It covers the full workflow:
